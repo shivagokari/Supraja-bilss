@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supraja Bliss - Delivering Happiness in Every Bite</title>
+    <meta name="description" content="Supraja Bliss is a joyful, high-quality homemade-style food brand offering premium cookies, pickles, and specialty food items across India.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-family: 'Outfit', sans-serif;"><i class="fa-solid fa-cookie-bite" style="color: #f59e0b; margin-right: 8px;"></i>Supraja Bliss</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fa-solid fa-shopping-cart" style="color: white;"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="mobile-menu" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars" style="color: white;"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="page-section">
+            <div class="hero">
+                <div class="hero-bg-cookie"></div>
+                <div class="hero-content">
+                    <h1>Delivering Happiness in <br><span class="highlight">Every Bite</span></h1>
+                    <p>Experience the warmth of homemade goodness. From our kitchen to your heart, savor premium cookies, traditional pickles, and more.</p>
+                    <a href="products.html" class="btn btn-primary">Shop All Products</a>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="features">
+                <div class="feature-item glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p style="color: var(--text-light)">100% natural and handpicked.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-heart"></i></div>
+                    <h3>Homemade Love</h3>
+                    <p style="color: var(--text-light)">Crafted with traditional recipes.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-truck"></i></div>
+                    <h3>Pan India Delivery</h3>
+                    <p style="color: var(--text-light)">Delivering smiles across India.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="page-section">
+            <div class="glass-panel" style="padding: 50px; display: flex; gap: 40px; flex-wrap: wrap; align-items: center;">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="images/about_image_1777115644098.png" style="width: 100%; border-radius: var(--border-radius); box-shadow: var(--shadow-soft);">
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Our Story</h2>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Supraja Bliss started with a simple belief: the best food is made with a mother's touch. Our journey began in a small home kitchen, driven by the desire to provide healthy, delicious, and authentic homemade snacks to our family.</p>
+                    <p style="color: var(--text-light);">Today, we bring that same warmth and love to homes across India. Every cookie, every jar of pickle, and every specialty item is crafted using premium ingredients, traditional recipes, and an abundance of joy.</p>
+                    <div style="margin-top: 30px;">
+                        <a href="products.html" class="btn btn-secondary">Explore Our Collection</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="page-section" style="overflow: hidden;">
+            <h2 class="section-title">What People Talks About Supraja Bliss</h2>
+            <div class="reviews-wrapper">
+                <div class="reviews-track">
+                    <!-- Original Set -->
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="rating-text">5.0 / 5</span>
+                        </div>
+                        <p class="review-text">"The chocolate chip cookies taste exactly like what my grandmother used to make! Absolutely delicious."</p>
+                        <h4 class="review-author">- Priya S.</h4>
+                    </div>
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            <span class="rating-text">4.0 / 5</span>
+                        </div>
+                        <p class="review-text">"Supraja Bliss pickles are a staple in our home now. Perfect blend of spices and authentic taste."</p>
+                        <h4 class="review-author">- Rahul M.</h4>
+                    </div>
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                            <span class="rating-text">3.8 / 5</span>
+                        </div>
+                        <p class="review-text">"Taste is amazing but the packaging was slightly dented when it arrived. Overall very good feedback."</p>
+                        <h4 class="review-author">- Amit K.</h4>
+                    </div>
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                            <span class="rating-text">3.8 / 5</span>
+                        </div>
+                        <p class="review-text">"Very healthy millet biscuits. Loved the flavor, just wish the delivery was a bit faster. Will buy again!"</p>
+                        <h4 class="review-author">- Neha V.</h4>
+                    </div>
+
+                    <!-- Duplicated Set for Infinite Loop -->
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="rating-text">5.0 / 5</span>
+                        </div>
+                        <p class="review-text">"The chocolate chip cookies taste exactly like what my grandmother used to make! Absolutely delicious."</p>
+                        <h4 class="review-author">- Priya S.</h4>
+                    </div>
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            <span class="rating-text">4.0 / 5</span>
+                        </div>
+                        <p class="review-text">"Supraja Bliss pickles are a staple in our home now. Perfect blend of spices and authentic taste."</p>
+                        <h4 class="review-author">- Rahul M.</h4>
+                    </div>
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                            <span class="rating-text">3.8 / 5</span>
+                        </div>
+                        <p class="review-text">"Taste is amazing but the packaging was slightly dented when it arrived. Overall very good feedback."</p>
+                        <h4 class="review-author">- Amit K.</h4>
+                    </div>
+                    <div class="review-card glass-panel">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                            <span class="rating-text">3.8 / 5</span>
+                        </div>
+                        <p class="review-text">"Very healthy millet biscuits. Loved the flavor, just wish the delivery was a bit faster. Will buy again!"</p>
+                        <h4 class="review-author">- Neha V.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section">
+            <h2 class="section-title">Get in Touch</h2>
+            <div style="display: flex; gap: 40px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;" class="glass-panel">
+                    <div style="padding: 40px;">
+                        <h3 style="margin-bottom: 20px; font-size: 1.8rem; color: #60a5fa;">Contact Info</h3>
+                        <p style="color: var(--text-light); margin-bottom: 20px;"><i class="fa-solid fa-envelope" style="margin-right: 10px;"></i> hello@suprajabliss.com</p>
+                        <p style="color: var(--text-light); margin-bottom: 20px;"><i class="fa-solid fa-phone" style="margin-right: 10px;"></i> +91 98765 43210</p>
+                        <p style="color: var(--text-light); margin-bottom: 20px;"><i class="fa-solid fa-location-dot" style="margin-right: 10px;"></i> Hyderabad, India</p>
+                        <div style="margin-top: 30px;">
+                            <a href="https://wa.me/919876543210" class="btn btn-primary" target="_blank"><i class="fa-brands fa-whatsapp" style="margin-right: 10px;"></i> Chat on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <div style="flex: 1.5; min-width: 300px;" class="glass-panel">
+                    <form id="contact-form" style="padding: 40px;">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Full Name *</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Working Number *</label>
+                                <input type="tel" pattern="[0-9]{10}" title="Enter a valid 10-digit number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Email Address</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Inquiry Type</label>
+                                <select>
+                                    <option>General Inquiry</option>
+                                    <option>Bulk Order Request</option>
+                                    <option>Partnership/Collab</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Message *</label>
+                            <textarea rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3 style="color: white;">Your Cart</h3>
+                <button class="close-btn" onclick="toggleCart()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items-container">
+                <!-- Cart items injected via JS -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span style="color: white;">Total:</span>
+                    <span id="cart-total-price" style="color: #60a5fa;">₹0</span>
+                </div>
+                <button class="btn btn-primary w-100" onclick="proceedToCheckout()" id="checkout-btn" disabled>Checkout Securely</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-overlay" id="checkout-overlay">
+        <div class="checkout-modal">
+            <div class="checkout-header">
+                <h3 style="color: white;">Secure Checkout</h3>
+                <button class="close-btn" onclick="closeCheckout()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="checkout-body">
+                <form id="checkout-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Full Name *" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <input type="tel" placeholder="Working Phone Number *" pattern="[0-9]{10}" title="Enter a 10-digit mobile number" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" placeholder="Alternative Number">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Full Address with House Number *" rows="3" required></textarea>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder="Pincode *" pattern="[0-9]{6}" title="Enter a valid 6-digit pincode" required>
+                    </div>
+                    <p style="color: #ef4444; font-size: 0.9rem; margin-bottom: 20px; text-align: center;">* Cash on Delivery (COD) is NOT available.</p>
+                    <button type="submit" class="btn btn-primary w-100">Pay <span id="checkout-final-price">₹0</span></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div class="thank-you-overlay" id="thank-you-overlay">
+        <div class="thank-you-modal">
+            <div class="thank-you-icon" style="margin-bottom: 0;">🙏</div>
+            <h2 style="font-size: 2.5rem; margin-bottom: 10px;">Thank You!</h2>
+            <p style="color: var(--text-light); font-size: 1rem;">Your order has been placed successfully.</p>
+            
+            <div class="invoice-box">
+                <div class="invoice-row">
+                    <span>Order Number:</span>
+                    <strong id="invoice-order-no">#ORD-XXXX</strong>
+                </div>
+                <div class="invoice-row">
+                    <span>Delivery Fee:</span>
+                    <strong>₹0 (Free)</strong>
+                </div>
+                <div class="invoice-row total-row">
+                    <span>Total Paid:</span>
+                    <span id="invoice-total">₹0</span>
+                </div>
+            </div>
+
+            <button class="btn btn-primary w-100" onclick="closeThankYou()">Continue Exploring</button>
+            <button class="btn btn-secondary w-100" style="margin-top: 15px;" onclick="downloadInvoice()"><i class="fa-solid fa-download" style="margin-right: 8px;"></i> Download Invoice</button>
+        </div>
+    </div>
+
+    <!-- Fake Live Ordering Status -->
+    <div class="live-order-toast" id="live-order-toast">
+        <div class="live-dot"></div>
+        <div class="live-text" id="live-order-text">Someone just ordered Cookies!</div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2 style="font-family: var(--font-heading); font-size: 1.8rem; background: linear-gradient(to right, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Supraja Bliss</h2>
+                <p style="color: var(--text-light); margin: 20px 0;">Delivering Happiness in Every Bite.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 style="color: white; margin-bottom: 20px;">Quick Links</h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                    <li><a href="index.html" style="color: var(--text-light); text-decoration: none;">Home</a></li>
+                    <li><a href="products.html" style="color: var(--text-light); text-decoration: none;">Products</a></li>
+                    <li><a href="index.html#about" style="color: var(--text-light); text-decoration: none;">About</a></li>
+                    <li><a href="index.html#contact" style="color: var(--text-light); text-decoration: none;">Contact</a></li>
+                    <li><a href="privacy.html" style="color: var(--text-light); text-decoration: none;">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="floating-whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
